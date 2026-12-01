@@ -11,7 +11,7 @@ Desenvolvo aplicações web e APIs REST com foco em código claro e soluções b
 
 🟢 **Disponível para oportunidades remotas** · Estágio · Trainee · Desenvolvedor Júnior
 
-<a href="https://atanaelcardoso.github.io/"><img alt="Portfólio" src="https://img.shields.io/badge/PORTFÓLIO-Visitar-5B5FEF?style=for-the-badge"></a>
+<a href="https://atanaelcardoso.com.br/"><img alt="Portfólio" src="https://img.shields.io/badge/PORTFÓLIO-Visitar-5B5FEF?style=for-the-badge"></a>
 <a href="https://github.com/atanaelcardoso"><img alt="GitHub" src="https://img.shields.io/badge/GITHUB-Acessar-24292F?style=for-the-badge&logo=github"></a>
 <a href="https://www.linkedin.com/in/atanaelcardoso/"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-Conectar-0A66C2?style=for-the-badge&logo=linkedin"></a>
 
@@ -21,21 +21,21 @@ Desenvolvo aplicações web e APIs REST com foco em código claro e soluções b
 
 ## 👨‍💻 Sobre mim
 
-Venho desenvolvendo experiência prática em diferentes etapas de aplicações: interface, integração com APIs, backend e persistência de dados.
+Sou estudante de **Análise e Desenvolvimento de Sistemas na Universidade Potiguar (UnP)** e desenvolvedor Full Stack Júnior. Tenho experiência prática no desenvolvimento de aplicações web, APIs REST e integrações com bancos de dados.
 
-Tenho interesse em **arquitetura de software, código limpo, automação e Inteligência Artificial**. Gosto de aprender na prática e de transformar requisitos em soluções organizadas e fáceis de manter.
+Busco criar soluções claras, organizadas e fáceis de manter, com atenção à separação de responsabilidades e à qualidade do código. Tenho interesse em desenvolvimento Backend, arquitetura de software e automação.
 
 ---
 
 ## 📚 O que estou estudando
 
-`Desenvolvimento Full Stack` · `Arquitetura de Software` · `APIs REST` · `Docker` · `IA Generativa` · `RAG e Agentes de IA`
+`Desenvolvimento Full Stack` · `Arquitetura de Software` · `APIs REST` · `Docker` · `Java e Spring Boot` · `Testes automatizados` · `IA Generativa`
 
 ---
 
-## 🎯 Objetivo
+## 🎯 Objetivo profissional
 
-Busco minha primeira oportunidade como **Desenvolvedor de Software Júnior, Estagiário ou Trainee**, com interesse em desenvolvimento Full Stack, backend e aplicações web.
+Busco oportunidades como **Desenvolvedor de Software Júnior, Estagiário ou Trainee**, com foco em desenvolvimento Full Stack e Backend. Quero contribuir com aplicações web e APIs enquanto continuo evoluindo tecnicamente e colaborando com a equipe.
 
 ---
 
