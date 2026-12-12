@@ -4,10 +4,9 @@
 
 ### Engenharia de Software Júnior · Full Stack
 
-**JavaScript · TypeScript · React · Node.js**
+**JavaScript · TypeScript · React · Node.js · Python**
 
-Estudante de **Análise e Desenvolvimento de Sistemas na Universidade Potiguar (UnP)**.<br>
-Desenvolvo aplicações web e APIs REST com foco em código claro e soluções bem organizadas.
+Desenvolvedor de aplicações web com foco em **backend, APIs REST e soluções Full Stack**.
 
 🟢 **Disponível para oportunidades remotas** · Estágio · Trainee · Desenvolvedor Júnior
 
@@ -21,21 +20,21 @@ Desenvolvo aplicações web e APIs REST com foco em código claro e soluções b
 
 ## 👨‍💻 Sobre mim
 
-Sou estudante de **Análise e Desenvolvimento de Sistemas na Universidade Potiguar (UnP)** e desenvolvedor Full Stack Júnior. Tenho experiência prática no desenvolvimento de aplicações web, APIs REST e integrações com bancos de dados.
+Desenvolvedor Full Stack Júnior com experiência no desenvolvimento de aplicações web, APIs REST e integrações com bancos de dados.
 
-Busco criar soluções claras, organizadas e fáceis de manter, com atenção à separação de responsabilidades e à qualidade do código. Tenho interesse em desenvolvimento Backend, arquitetura de software e automação.
+Busco escrever código organizado, separar responsabilidades e construir soluções claras e fáceis de manter. Tenho interesse em backend, arquitetura de software, testes automatizados e automação.
 
 ---
 
 ## 📚 O que estou estudando
 
-`Desenvolvimento Full Stack` · `Arquitetura de Software` · `APIs REST` · `Docker` · `Java e Spring Boot` · `Testes automatizados` · `IA Generativa`
+`Java e Spring Boot` · `Arquitetura de software` · `Testes automatizados` · `APIs REST e integrações` · `Docker Compose` · `Clean Architecture`
 
 ---
 
 ## 🎯 Objetivo profissional
 
-Busco oportunidades como **Desenvolvedor de Software Júnior, Estagiário ou Trainee**, com foco em desenvolvimento Full Stack e Backend. Quero contribuir com aplicações web e APIs enquanto continuo evoluindo tecnicamente e colaborando com a equipe.
+Busco oportunidades como **Desenvolvedor de Software Júnior, Estagiário ou Trainee**, com foco em desenvolvimento Full Stack e Backend. Quero contribuir com aplicações web e APIs, colaborar com equipes de desenvolvimento e evoluir tecnicamente por meio de desafios reais.
 
 ---
 
@@ -44,45 +43,42 @@ Busco oportunidades como **Desenvolvedor de Software Júnior, Estagiário ou Tra
 <div align="center">
 
 <p><strong>Frontend</strong><br>
-<img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-<img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
-<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
-<img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
-<img alt="Bootstrap" src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white">
-<img alt="Axios" src="https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge&logo=axios&logoColor=white">
-<img alt="Styled Components" src="https://img.shields.io/badge/Styled_Components-DB7093?style=for-the-badge&logo=styledcomponents&logoColor=white">
-<img alt="React DnD" src="https://img.shields.io/badge/React_DnD-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"></p>
+<a href="https://developer.mozilla.org/docs/Web/HTML"><img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"></a>
+<a href="https://developer.mozilla.org/docs/Web/CSS"><img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"></a>
+<a href="https://developer.mozilla.org/docs/Web/JavaScript"><img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=1A1A1A"></a>
+<a href="https://www.typescriptlang.org"><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"></a>
+<a href="https://react.dev"><img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"></a>
+<a href="https://getbootstrap.com"><img alt="Bootstrap" src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white"></a>
+</p>
 
 <p><strong>Backend</strong><br>
-<img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white">
-<img alt="Express" src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white">
-<img alt="JWT" src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white">
-<img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white">
-<img alt="Spring Boot" src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white">
-<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-<img alt="Django" src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"></p>
+<a href="https://nodejs.org"><img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"></a>
+<a href="https://expressjs.com"><img alt="Express" src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white"></a>
+<a href="https://www.python.org"><img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B"></a>
+<a href="https://www.djangoproject.com"><img alt="Django" src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"></a>
+</p>
 
-<p><strong>Dados e ferramentas</strong><br>
-<img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
-<img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white">
-<img alt="SQLite" src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white">
-<img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white">
-<img alt="Prisma" src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white">
-<img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
-<img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
-<img alt="Postman" src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white">
-<img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
-<img alt="Docker Compose" src="https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white"></p>
+<p><strong>Bancos de dados</strong><br>
+<a href="https://www.mysql.com"><img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"></a>
+<a href="https://www.postgresql.org"><img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"></a>
+<a href="https://www.sqlite.org"><img alt="SQLite" src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"></a>
+<a href="https://www.prisma.io"><img alt="Prisma" src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white"></a>
+</p>
 
-<p><strong>Integrações e testes</strong><br>
-<img alt="TMDB API" src="https://img.shields.io/badge/TMDB_API-01B4E4?style=for-the-badge&logo=themoviedatabase&logoColor=white">
-<img alt="LocalStack" src="https://img.shields.io/badge/LocalStack-5D5DFF?style=for-the-badge&logo=localstack&logoColor=white">
-<img alt="AWS S3, SNS e Lambda" src="https://img.shields.io/badge/AWS_S3%20%7C%20SNS%20%7C%20Lambda-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white">
-<img alt="Azure Storage" src="https://img.shields.io/badge/Azure_Storage-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white">
-<img alt="SendGrid" src="https://img.shields.io/badge/SendGrid-1A82E2?style=for-the-badge&logo=twilio&logoColor=white">
-<img alt="boto3" src="https://img.shields.io/badge/boto3-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white">
-<img alt="pytest e pytest-django" src="https://img.shields.io/badge/pytest%20%7C%20pytest--django-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white"></p>
+<p><strong>Ferramentas e qualidade</strong><br>
+<a href="https://git-scm.com"><img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"></a>
+<a href="https://github.com/atanaelcardoso"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"></a>
+<a href="https://www.docker.com"><img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"></a>
+<a href="https://docs.docker.com/compose/"><img alt="Docker Compose" src="https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white"></a>
+<a href="https://docs.pytest.org"><img alt="pytest" src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white"></a>
+</p>
+
+<p><strong>Integrações e em estudo</strong><br>
+<a href="https://localstack.cloud"><img alt="LocalStack" src="https://img.shields.io/badge/LocalStack-5D5DFF?style=for-the-badge&logo=localstack&logoColor=white"></a>
+<a href="https://aws.amazon.com"><img alt="AWS S3, SNS e Lambda" src="https://img.shields.io/badge/AWS_S3%20%E2%80%A2%20SNS%20%E2%80%A2%20Lambda-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"></a>
+<a href="https://dev.java"><img alt="Java" src="https://img.shields.io/badge/Java-em_estudo-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"></a>
+<a href="https://spring.io/projects/spring-boot"><img alt="Spring Boot" src="https://img.shields.io/badge/Spring_Boot-em_estudo-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"></a>
+</p>
 
 </div>
 
