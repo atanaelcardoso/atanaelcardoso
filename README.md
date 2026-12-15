@@ -2,85 +2,76 @@
 
 # Atanael Cardoso
 
-### Engenharia de Software Júnior · Full Stack
+### Desenvolvedor Full Stack junior
 
-**JavaScript · TypeScript · React · Node.js · Python**
+**JavaScript · TypeScript · Python · React · Node.js · Django · Cloud & Automação**
 
-Desenvolvedor de aplicações web com foco em **backend, APIs REST e soluções Full Stack**.
+Engenheiro de software focado em entender problemas reais de negócio, desenhar arquiteturas escaláveis e entregar soluções ponta a ponta em produção.
 
-🟢 **Disponível para oportunidades remotas** · Estágio · Trainee · Desenvolvedor Júnior
+🟢 **Disponível para oportunidades remotas ou em Natal/RN** · Desenvolvedor Júnior · Trainee · Estágio
 
-<a href="https://atanaelcardoso.com.br/"><img alt="Portfólio" src="https://img.shields.io/badge/PORTFÓLIO-Visitar-5B5FEF?style=for-the-badge"></a>
-<a href="https://github.com/atanaelcardoso"><img alt="GitHub" src="https://img.shields.io/badge/GITHUB-Acessar-24292F?style=for-the-badge&logo=github"></a>
-<a href="https://www.linkedin.com/in/atanaelcardoso/"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-Conectar-0A66C2?style=for-the-badge&logo=linkedin"></a>
-
-</div>
+[![Portfólio](https://img.shields.io/badge/PORTFÓLIO-Visitar-5B5FEF?style=for-the-badge)](https://atanaelcardoso.com.br/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Conectar-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/atanaelcardoso/)
 
 ---
 
-## 👨‍💻 Sobre mim
+## 👨‍💻 Como eu atuo
 
-Desenvolvedor Full Stack Júnior com experiência no desenvolvimento de aplicações web, APIs REST e integrações com bancos de dados.
+No cenário atual de desenvolvimento com Inteligência Artificial, escrever código é apenas uma etapa. Meu foco está em conectar a engenharia de software diretamente à operação para eliminar trabalho manual e gerar eficiência:
 
-Busco escrever código organizado, separar responsabilidades e construir soluções claras e fáceis de manter. Tenho interesse em backend, arquitetura de software, testes automatizados e automação.
-
----
-
-## 📚 O que estou estudando
-
-`Java e Spring Boot` · `Arquitetura de software` · `Testes automatizados` · `APIs REST e integrações` · `Docker Compose` · `Clean Architecture`
+* **Arquitetura e System Design:** Desenho de fluxos de dados, separação de responsabilidades (Clean Architecture), processamento assíncrono com filas/eventos e modelagem relacional.
+* **Automação e IA Aplicada:** Extração estruturada de dados de documentos (OCR e APIs de LLMs), integração entre sistemas via APIs RESTful e pipelines automatizados.
+* **Entrega Ponta a Ponta (Deploy):** Experiência prática configurando servidores Linux, NGINX (proxy reverso), PM2, Docker Compose e hospedagem em nuvem.
 
 ---
 
-## 🎯 Objetivo profissional
+## 🚀 Projetos em Destaque (Arquitetura & Problema Resolvido)
 
-Busco oportunidades como **Desenvolvedor de Software Júnior, Estagiário ou Trainee**, com foco em desenvolvimento Full Stack e Backend. Quero contribuir com aplicações web e APIs, colaborar com equipes de desenvolvimento e evoluir tecnicamente por meio de desafios reais.
+| Projeto | Problema Resolvido & Arquitetura | Stack Principal |
+| :--- | :--- | :--- |
+| **[Quick Filler](https://github.com/atanaelcardoso/desafio-programador)** | **Automação Documental:** Pipeline web que elimina digitação manual extraindo dados de cartões de ponto e holerites em PDF via OCR, com revisão humana e exportação para planilhas. | `React` `Node.js` `Express` `Tesseract.js` `XLSX` |
+| **[CineScope](https://github.com/atanaelcardoso/CineScope)** | **Arquitetura Assíncrona Cloud:** Aplicação desacoplada usando filas (SQS) e funções serverless (Lambda) via LocalStack para exportação de relatórios sem travar a interface. | `Python` `Django` `PostgreSQL` `AWS` `Docker` `Pytest` |
+| **[Discord Clone](https://github.com/atanaelcardoso/discord-clone)** | **Sistema Cliente-Servidor:** Separação estrita entre cliente e API containerizados, com controle de permissões, cargos e mensageria em banco relacional. | `TypeScript` `React` `Node.js` `Prisma` `PostgreSQL` `Docker` |
 
 ---
 
-## 🧰 Tecnologias
+## 📚 Foco Atual de Evolução
 
-<div align="center">
+* **Sistemas com IA em Produção:** Arquiteturas RAG, extração estruturada com LLMs e agentes autônomos.
+* **System Design:** Resiliência, mensageria assíncrona, cache e escalabilidade.
+* **Ecossistema Backend:** Aprofundamento em Java, Spring Boot e testes automatizados.
 
-<p><strong>Frontend</strong><br>
-<a href="https://developer.mozilla.org/docs/Web/HTML"><img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"></a>
-<a href="https://developer.mozilla.org/docs/Web/CSS"><img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"></a>
-<a href="https://developer.mozilla.org/docs/Web/JavaScript"><img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=1A1A1A"></a>
-<a href="https://www.typescriptlang.org"><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"></a>
-<a href="https://react.dev"><img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"></a>
-<a href="https://getbootstrap.com"><img alt="Bootstrap" src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white"></a>
-</p>
+---
 
-<p><strong>Backend</strong><br>
-<a href="https://nodejs.org"><img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"></a>
-<a href="https://expressjs.com"><img alt="Express" src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white"></a>
-<a href="https://www.python.org"><img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B"></a>
-<a href="https://www.djangoproject.com"><img alt="Django" src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"></a>
-</p>
+## 🧰 Stack Tecnológica
 
-<p><strong>Bancos de dados</strong><br>
-<a href="https://www.mysql.com"><img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"></a>
-<a href="https://www.postgresql.org"><img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"></a>
-<a href="https://www.sqlite.org"><img alt="SQLite" src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"></a>
-<a href="https://www.prisma.io"><img alt="Prisma" src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white"></a>
-</p>
+**Arquitetura & Cloud**
 
-<p><strong>Ferramentas e qualidade</strong><br>
-<a href="https://git-scm.com"><img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"></a>
-<a href="https://github.com/atanaelcardoso"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"></a>
-<a href="https://www.docker.com"><img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"></a>
-<a href="https://docs.docker.com/compose/"><img alt="Docker Compose" src="https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white"></a>
-<a href="https://docs.pytest.org"><img alt="pytest" src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white"></a>
-</p>
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS_S3_|_SQS_|_Lambda-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![LocalStack](https://img.shields.io/badge/LocalStack-5D5DFF?style=for-the-badge&logo=localstack&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![NGINX](https://img.shields.io/badge/NGINX-009639?style=for-the-badge&logo=nginx&logoColor=white)
 
-<p><strong>Integrações e em estudo</strong><br>
-<a href="https://localstack.cloud"><img alt="LocalStack" src="https://img.shields.io/badge/LocalStack-5D5DFF?style=for-the-badge&logo=localstack&logoColor=white"></a>
-<a href="https://aws.amazon.com"><img alt="AWS S3, SNS e Lambda" src="https://img.shields.io/badge/AWS_S3%20%E2%80%A2%20SNS%20%E2%80%A2%20Lambda-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"></a>
-<a href="https://dev.java"><img alt="Java" src="https://img.shields.io/badge/Java-em_estudo-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"></a>
-<a href="https://spring.io/projects/spring-boot"><img alt="Spring Boot" src="https://img.shields.io/badge/Spring_Boot-em_estudo-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"></a>
-</p>
+**Backend & Dados**
 
-</div>
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+
+**Frontend & Linguagens**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=1A1A1A)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white)
+
 
 ---
 
@@ -88,4 +79,4 @@ Busco oportunidades como **Desenvolvedor de Software Júnior, Estagiário ou Tra
 
 Aberto a oportunidades remotas e a conexões com pessoas da área de tecnologia.
 
-[💼 LinkedIn](https://www.linkedin.com/in/atanaelcardoso/) · [💻 GitHub](https://github.com/atanaelcardoso) · [🌐 Portfólio](https://atanaelcardoso.github.io/)
+[💼 LinkedIn](https://www.linkedin.com/in/atanaelcardoso/) · [🌐 Portfólio](https://atanaelcardoso.github.io/)
